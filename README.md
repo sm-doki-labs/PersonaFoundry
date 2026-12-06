@@ -4,6 +4,9 @@
 
 **기획 브리프 한 장으로 캐릭터 한 명의 외모·영상·페르소나·학습 자산을 만드는 에이전틱 캐릭터 공장**
 
+논문(프리프린트): [Persona Foundry: A Source-Linked Framework Design for AI Persona Construction](https://doi.org/10.5281/zenodo.24052851)
+
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24052851.svg)](https://doi.org/10.5281/zenodo.24052851)
 ![Python 3.12](https://img.shields.io/badge/python-3.12-3776AB?logo=python&logoColor=white)
 ![uv](https://img.shields.io/badge/packaging-uv-DE5FE9)
 ![Ruff](https://img.shields.io/badge/lint-ruff-D7FF64)
